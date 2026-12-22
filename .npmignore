@@ -1,32 +1,60 @@
-# v1.3.23 October 11, 2014
+# 2020 May 5
 # https://github.com/bevry/base
 
-# Temp Files
-**/*.log
-**/.docpad.db
+# System Files
+**/.DS_Store
 
-# Build Files
+# Temp Files
+**/.docpad.db
+**/*.log
+**/*.cpuprofile
+**/*.heapsnapshot
+
+# Editor Files
+.c9/
+.vscode/
+
+# Private Files
+.env
+.idea
+.cake_task_cache
+
+# Build Caches
 build/
 components/
 bower_components/
 node_modules/
+.pnp/
+.pnp.js
 
-# Private Files
-.env
+# Ecosystem Files
+.dependabout
+.github
 
-# Development Files
-.editorconfig
-.eslintrc
-.jshintrc
-coffeelint.json
-.travis*
-Cakefile
-Makefile
+# -------------------------------------
+# CDN Inclusions, Package Exclusions
+
+# Documentation Files
+docs/
+guides/
 BACKERS.md
 CONTRIBUTING.md
 HISTORY.md
-**/src/
-**/test/
+
+# Development Files
+web/
+**/example*
+**/test*
+.babelrc*
+.editorconfig
+.eslintrc*
+.jshintrc
+.jscrc
+coffeelint*
+.travis*
+nakefile*
+Cakefile
+Makefile
 
 # Other Package Definitions
 template.js
@@ -34,6 +62,6 @@ component.json
 bower.json
 
 # =====================================
-# CUSTOM MODIFICATIONS
+# CUSTOM
 
 # None
